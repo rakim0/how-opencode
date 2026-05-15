@@ -1,5 +1,7 @@
 # How — an opencode skill for explaining codebases
 
+insipired from: [poteto/how](github.com/poteto/how)
+
 An opencode plugin that adds the `/how` skill: ask how a subsystem, feature, or flow works, and the agent produces a clear architectural explanation at the level of a senior engineer onboarding onto a new area.
 
 ## What it does
